@@ -37,6 +37,12 @@ quietly eats the margin.
 ## Install
 
 ```bash
+pip install pricing-and-break-even-calculator
+```
+
+Or from source:
+
+```bash
 git clone https://github.com/dhkcapital3-hub/pricing-and-break-even-calculator.git
 cd pricing-and-break-even-calculator
 pip install -e ".[dev]"
