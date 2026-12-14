@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pricing-and-break-even-calculator"
 version = "0.1.0"
-description = "Small, auditable pricing and break-even calculator for startups: contribution margin, break-even, discount and cost-rise impact"
+description = "Small, auditable pricing and break-even calculator: contribution margin, break-even, discount and cost-rise impact"
 readme = "README.md"
 authors = [{name = "Diana Kwon", email = "godiana1101@gmail.com"}]
 license = {text = "MIT"}
 requires-python = ">=3.10"
-keywords = ["finance", "fp-and-a", "cfo", "startup-finance", "python"]
+keywords = ["finance", "fp-and-a", "cfo", "corporate-finance", "python"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",

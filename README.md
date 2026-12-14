@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-Small, auditable pricing math for small businesses.
+Small, auditable pricing math for finance teams.
 
 No API keys. No network calls. No black box. Every number can be
 traced back to its inputs, and every draft summary is marked
@@ -14,7 +14,7 @@ Built by Diana Kwon.
 
 ## Who it's for
 
-The founder or fractional CFO who sets prices on instinct and needs
+The CFO or FP&A lead who sees prices set on instinct and needs
 the numbers behind the instinct — before a discount or a cost rise
 quietly eats the margin.
 
